@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact NextStep Digital Hub.">
+  <title>NextStep Digital Hub | Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html"><span class="brand-mark">N</span><span>NextStep <small>Digital Hub</small></span></a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a class="active" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h1>Every big journey<br><span>starts with a question.</span></h1>
+        <p class="lead narrow">Send a message using the sample form below. We would be glad to hear from you.</p>
+      </div>
+    </section>
+
+    <section class="section container contact-grid">
+      <div class="contact-intro">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2>Tell us what you want to learn.</h2>
+        <p>Use this form to show your interest in one of our learning areas or ask a question about the NextStep Digital Hub concept.</p>
+        <div class="contact-detail"><span class="detail-icon">⌖</span><div><strong>Location</strong><p>Monrovia, Liberia</p></div></div>
+        <div class="contact-detail"><span class="detail-icon">✉</span><div><strong>Email</strong><p>hello@nextstepdigital.example</p></div></div>
+        <p class="small-note">The contact details are sample information for this classroom project.</p>
+      </div>
+
+      <form class="contact-form" action="#" method="post">
+        <h2>Contact form</h2>
+        <label for="fullname">Full name</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" placeholder="name@example.com" required>
+
+        <label for="interest">What are you interested in?</label>
+        <select id="interest" name="interest">
+          <option value="computer-basics">Computer Basics</option>
+          <option value="office-applications">Office Applications</option>
+          <option value="web-design">Introduction to Web Design</option>
+          <option value="other">Other question</option>
+        </select>
+
+        <fieldset>
+          <legend>How should we respond?</legend>
+          <label class="choice"><input type="radio" name="response" value="email" checked> Email</label>
+          <label class="choice"><input type="radio" name="response" value="phone"> Phone</label>
+        </fieldset>
+
+        <label class="choice consent"><input type="checkbox" name="updates" value="yes"> I would like to receive learning updates.</label>
+
+        <label for="message">Your message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Write your message here..."></textarea>
+
+        <button class="button submit-button" type="submit">Submit message</button>
+        <p class="small-note">Demonstration only: this HTML form does not send or store messages because no backend is connected.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><p>© 2026 NextStep Digital Hub. ART 277 classroom project.</p><p><a href="index.html">Back to home ↑</a></p></div></footer>
+</body>
+</html>
